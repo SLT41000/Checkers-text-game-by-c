@@ -4,6 +4,7 @@ Run `make play` from this folder with a C++17 compiler. No network or extra pack
 
 Choose 1 for a three-ply alpha-beta bot, then W or B. Choose 2 to share the keyboard. White moves first. Brackets mark the last move.
 
+- In an SGR mouse terminal (such as iTerm2), use a window at least 44 columns by 22 rows. Click your piece, then a destination marked `< >`. Click the same piece to cancel or another to switch. Click promotions default to queen; type a move to underpromote. Use `./chess --no-mouse` for keyboard-only mode.
 - Move with `e2e4` or `e2 e4`. Type `moves` to see legal choices.
 - Castle with `O-O` or `O-O-O`. For en passant enter the pawn's destination as usual.
 - Promote with `a7a8q` (queen), `r`, `b`, or `n` as the suffix. No suffix means queen.

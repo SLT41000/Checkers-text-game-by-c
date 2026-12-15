@@ -8,3 +8,4 @@ play: chess
 
 test: chess
 	sh tests.sh
+	python3 mouse_test.py
